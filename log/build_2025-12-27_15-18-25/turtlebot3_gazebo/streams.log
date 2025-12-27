@@ -1,0 +1,479 @@
+[0.073s] Invoking command in '/ros2_ws/build/turtlebot3_gazebo': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/ros2_ws/install/webots_ros2:/ros2_ws/install/webots_ros2_universal_robot:/ros2_ws/install/webots_ros2_turtlebot:/ros2_ws/install/webots_ros2_tiago:/ros2_ws/install/webots_ros2_tests:/ros2_ws/install/webots_ros2_tesla:/ros2_ws/install/webots_ros2_mavic:/ros2_ws/install/webots_ros2_husarion:/ros2_ws/install/webots_ros2_epuck:/ros2_ws/install/webots_ros2_crazyflie:/ros2_ws/install/webots_ros2_importer:/ros2_ws/install/turtlebot3_teleop:/ros2_ws/install/turtlebot3_example:/ros2_ws/install/py_srvcli:/ros2_ws/install/my_package:/ros2_ws/install/launch_testing_examples:/ros2_ws/install/examples_rclpy_pointcloud_publisher:/ros2_ws/install/examples_rclpy_minimal_subscriber:/ros2_ws/install/examples_rclpy_minimal_service:/ros2_ws/install/examples_rclpy_minimal_publisher:/ros2_ws/install/examples_rclpy_minimal_client:/ros2_ws/install/examples_rclpy_minimal_action_server:/ros2_ws/install/examples_rclpy_minimal_action_client:/ros2_ws/install/examples_rclpy_guard_conditions:/ros2_ws/install/examples_rclpy_executors:/ros2_ws/install/BurgerRobot_Simulation:/opt/ros/jazzy /usr/bin/cmake /ros2_ws/src/turtlebot3_simulations/turtlebot3_gazebo -DCMAKE_INSTALL_PREFIX=/ros2_ws/install/turtlebot3_gazebo
+[0.669s] -- The C compiler identification is GNU 13.3.0
+[0.669s] -- The CXX compiler identification is GNU 13.3.0
+[0.670s] -- Detecting C compiler ABI info
+[0.916s] -- Detecting C compiler ABI info - done
+[0.942s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.943s] -- Detecting C compile features
+[0.943s] -- Detecting C compile features - done
+[0.975s] -- Detecting CXX compiler ABI info
+[1.322s] -- Detecting CXX compiler ABI info - done
+[1.347s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[1.348s] -- Detecting CXX compile features
+[1.348s] -- Detecting CXX compile features - done
+[1.387s] -- Found ament_cmake: 2.5.4 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[1.991s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[2.499s] -- Found ros_gz_sim: 1.0.16 (/opt/ros/jazzy/share/ros_gz_sim/cmake)
+[2.769s] -- Found rosidl_generator_c: 4.6.6 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+[2.841s] -- Found rosidl_generator_cpp: 4.6.6 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+[2.936s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[3.036s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[3.405s] -- Found rmw_implementation_cmake: 7.3.2 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)
+[3.431s] -- Found rmw_fastrtps_cpp: 8.4.3 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)
+[3.848s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.13")  
+[3.909s] -- Found FastRTPS: /opt/ros/jazzy/include (Required is at least version "2.13") 
+[3.969s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[4.782s] -- Found nav_msgs: 5.3.6 (/opt/ros/jazzy/share/nav_msgs/cmake)
+[4.841s] -- Found sensor_msgs: 5.3.6 (/opt/ros/jazzy/share/sensor_msgs/cmake)
+[4.885s] -- Found gz_math_vendor: 0.0.8 (/opt/ros/jazzy/share/gz_math_vendor/cmake)
+[4.923s] -- Looking for gz-math7 -- found version 7.5.2
+[4.945s] -- Searching for dependencies of gz-math7
+[4.954s] -- Looking for gz-utils2 -- found version 2.2.1
+[4.955s] -- Searching for dependencies of gz-utils2
+[4.976s] -- Found gz_sim_vendor: 0.0.8 (/opt/ros/jazzy/share/gz_sim_vendor/cmake)
+[5.258s] -- Looking for gz-sim8 -- found version 8.9.0
+[5.258s] -- Searching for dependencies of gz-sim8
+[5.267s] -- Looking for sdformat14 -- found version 14.8.0
+[5.267s] -- Searching for dependencies of sdformat14
+[5.278s] -- Checking for module 'tinyxml2'
+[5.322s] --   Found tinyxml2, version 10.0.0
+[5.423s] -- Looking for gz-math7 -- found version 7.5.2
+[5.423s] -- Looking for gz-utils2 -- found version 2.2.1
+[5.423s] -- Searching for dependencies of gz-utils2
+[5.424s] -- Searching for <gz-utils2> component [cli]
+[5.434s] -- Looking for gz-utils2-cli -- found version 2.2.1
+[5.435s] -- Searching for dependencies of gz-utils2-cli
+[5.446s] -- Looking for gz-plugin2 -- found version 2.0.4
+[5.446s] -- Searching for dependencies of gz-plugin2
+[5.447s] -- Looking for gz-utils2 -- found version 2.2.1
+[5.448s] -- Searching for <gz-plugin2> component [loader]
+[5.457s] -- Looking for gz-plugin2-loader -- found version 2.0.4
+[5.457s] -- Searching for dependencies of gz-plugin2-loader
+[5.459s] -- Searching for <gz-plugin2> component [register]
+[5.468s] -- Looking for gz-plugin2-register -- found version 2.0.4
+[5.468s] -- Searching for dependencies of gz-plugin2-register
+[5.479s] -- Looking for gz-transport13 -- found version 13.4.1
+[5.479s] -- Searching for dependencies of gz-transport13
+[5.834s] -- Found Protobuf: /usr/lib/x86_64-linux-gnu/libprotobuf.so (found version "3.21.12") 
+[5.883s] -- Config-file not installed for ZeroMQ -- checking for pkg-config
+[5.895s] -- Checking for module 'libzmq >= 4'
+[5.939s] --   Found libzmq, version 4.3.5
+[6.074s] -- Found ZeroMQ: TRUE (Required is at least version "4") 
+[6.089s] -- Checking for module 'uuid'
+[6.129s] --   Found uuid, version 2.39.3
+[6.208s] -- Found UUID: TRUE  
+[6.209s] -- Looking for gz-utils2 -- found version 2.2.1
+[6.219s] -- Looking for gz-msgs10 -- found version 10.3.2
+[6.219s] -- Searching for dependencies of gz-msgs10
+[6.277s] -- Looking for gz-utils2 -- found version 2.2.1
+[6.278s] -- Looking for gz-math7 -- found version 7.5.2
+[6.293s] -- Searching for <gz-transport13> component [log]
+[6.302s] -- Looking for gz-transport13-log -- found version 13.4.1
+[6.302s] -- Searching for dependencies of gz-transport13-log
+[6.303s] -- Searching for <gz-transport13> component [parameters]
+[6.311s] -- Looking for gz-transport13-parameters -- found version 13.4.1
+[6.311s] -- Searching for dependencies of gz-transport13-parameters
+[6.312s] -- Looking for gz-msgs10 -- found version 10.3.2
+[6.322s] -- Looking for gz-common5 -- found version 5.7.1
+[6.322s] -- Searching for dependencies of gz-common5
+[6.322s] -- Looking for gz-utils2 -- found version 2.2.1
+[6.325s] -- Looking for dlfcn.h - found
+[6.328s] -- Looking for libdl - found
+[6.329s] -- Found DL: TRUE  
+[6.344s] -- Searching for <gz-common5> component [av]
+[6.354s] -- Looking for gz-common5-av -- found version 5.7.1
+[6.354s] -- Searching for dependencies of gz-common5-av
+[6.364s] -- Checking for module 'libswscale'
+[6.409s] --   Found libswscale, version 7.5.100
+[6.516s] -- Found SWSCALE: TRUE  
+[6.526s] -- Checking for module 'libavdevice >= 56.4.100'
+[6.567s] --   Found libavdevice, version 60.3.100
+[6.701s] -- Found AVDEVICE: TRUE (Required is at least version "56.4.100") 
+[6.716s] -- Checking for module 'libavformat'
+[6.770s] --   Found libavformat, version 60.16.100
+[6.887s] -- Found AVFORMAT: TRUE  
+[6.897s] -- Checking for module 'libavcodec'
+[6.938s] --   Found libavcodec, version 60.31.102
+[7.034s] -- Found AVCODEC: TRUE  
+[7.049s] -- Checking for module 'libavutil'
+[7.107s] --   Found libavutil, version 58.29.100
+[7.214s] -- Found AVUTIL: TRUE  
+[7.217s] -- Searching for <gz-common5> component [events]
+[7.232s] -- Looking for gz-common5-events -- found version 5.7.1
+[7.232s] -- Searching for dependencies of gz-common5-events
+[7.233s] -- Looking for gz-math7 -- found version 7.5.2
+[7.236s] -- Searching for <gz-common5> component [graphics]
+[7.249s] -- Looking for gz-common5-graphics -- found version 5.7.1
+[7.250s] -- Searching for dependencies of gz-common5-graphics
+[7.251s] -- Looking for gz-math7 -- found version 7.5.2
+[7.283s] -- Found GzAssimp: TRUE (found version "5.3.0") 
+[7.285s] -- Searching for <gz-common5> component [io]
+[7.297s] -- Looking for gz-common5-io -- found version 5.7.1
+[7.297s] -- Searching for dependencies of gz-common5-io
+[7.298s] -- Searching for <gz-common5> component [profiler]
+[7.311s] -- Looking for gz-common5-profiler -- found version 5.7.1
+[7.311s] -- Searching for dependencies of gz-common5-profiler
+[7.324s] -- Looking for gz-fuel_tools9 -- found version 9.1.1
+[7.324s] -- Searching for dependencies of gz-fuel_tools9
+[7.619s] -- Found CURL: /usr/lib/x86_64-linux-gnu/libcurl.so (found version "8.5.0")  
+[7.659s] -- Checking for module 'jsoncpp'
+[7.705s] --   Found jsoncpp, version 1.9.5
+[7.788s] -- Found JSONCPP: TRUE  
+[7.843s] -- Checking for module 'yaml-0.1'
+[7.891s] --   Found yaml-0.1, version 0.2.5
+[7.991s] -- Found YAML: TRUE  
+[8.003s] -- Checking for module 'libzip'
+[8.053s] --   Found libzip, version 1.7.3
+[8.160s] -- Found ZIP: TRUE  
+[8.161s] -- Looking for gz-utils2 -- found version 2.2.1
+[8.162s] -- Looking for gz-common5 -- found version 5.7.1
+[8.163s] -- Searching for dependencies of gz-common5
+[8.164s] -- Looking for gz-utils2 -- found version 2.2.1
+[8.164s] -- Looking for dlfcn.h - found
+[8.164s] -- Looking for libdl - found
+[8.180s] -- Searching for <gz-common5> component [testing]
+[8.193s] -- Looking for gz-common5-testing -- found version 5.7.1
+[8.194s] -- Searching for dependencies of gz-common5-testing
+[8.197s] -- Looking for gz-math7 -- found version 7.5.2
+[8.198s] -- Looking for gz-msgs10 -- found version 10.3.2
+[8.212s] -- Looking for gz-gui8 -- found version 8.4.0
+[8.213s] -- Searching for dependencies of gz-gui8
+[8.304s] -- Looking for gz-utils2 -- found version 2.2.1
+[8.304s] -- Looking for gz-math7 -- found version 7.5.2
+[8.305s] -- Looking for gz-common5 -- found version 5.7.1
+[8.306s] -- Looking for gz-plugin2 -- found version 2.0.4
+[8.307s] -- Looking for gz-transport13 -- found version 13.4.1
+[8.320s] -- Looking for gz-rendering8 -- found version 8.2.2
+[8.321s] -- Searching for dependencies of gz-rendering8
+[8.322s] -- Looking for gz-math7 -- found version 7.5.2
+[8.322s] -- Searching for dependencies of gz-math7
+[8.323s] -- Looking for gz-utils2 -- found version 2.2.1
+[8.324s] -- Searching for <gz-math7> component [eigen3]
+[8.337s] -- Looking for gz-math7-eigen3 -- found version 7.5.2
+[8.338s] -- Searching for dependencies of gz-math7-eigen3
+[8.378s] -- Looking for gz-common5 -- found version 5.7.1
+[8.379s] -- Searching for dependencies of gz-common5
+[8.379s] -- Looking for gz-utils2 -- found version 2.2.1
+[8.379s] -- Looking for dlfcn.h - found
+[8.380s] -- Looking for libdl - found
+[8.395s] -- Searching for <gz-common5> component [graphics]
+[8.396s] -- Searching for <gz-common5> component [events]
+[8.396s] -- Searching for <gz-common5> component [geospatial]
+[8.406s] -- Looking for gz-common5-geospatial -- found version 5.7.1
+[8.407s] -- Searching for dependencies of gz-common5-geospatial
+[8.408s] -- Looking for gz-math7 -- found version 7.5.2
+[8.409s] -- Looking for gz-common5 -- found version 5.7.1
+[8.411s] -- Looking for gz-plugin2 -- found version 2.0.4
+[8.411s] -- Searching for dependencies of gz-plugin2
+[8.412s] -- Looking for gz-utils2 -- found version 2.2.1
+[8.413s] -- Searching for <gz-plugin2> component [all]
+[8.424s] -- Looking for all libraries of gz-plugin2 -- found version 2.0.4
+[8.425s] -- Looking for gz-plugin2 -- found version 2.0.4
+[8.427s] -- Looking for gz-utils2 -- found version 2.2.1
+[8.480s] -- Found OpenGL: /usr/lib/x86_64-linux-gnu/libOpenGL.so  found components: OpenGL 
+[8.483s] -- Looking for gz-msgs10 -- found version 10.3.2
+[8.569s] -- Looking for gz-physics7 -- found version 7.5.0
+[8.569s] -- Searching for dependencies of gz-physics7
+[8.569s] -- Looking for gz-common5 -- found version 5.7.1
+[8.570s] -- Looking for gz-math7 -- found version 7.5.2
+[8.571s] -- Looking for gz-plugin2 -- found version 2.0.4
+[8.571s] -- Looking for gz-utils2 -- found version 2.2.1
+[8.573s] -- Searching for <gz-physics7> component [heightmap]
+[8.580s] -- Looking for gz-physics7-heightmap -- found version 7.5.0
+[8.580s] -- Searching for dependencies of gz-physics7-heightmap
+[8.580s] -- Looking for gz-common5 -- found version 5.7.1
+[8.581s] -- Searching for <gz-physics7> component [mesh]
+[8.589s] -- Looking for gz-physics7-mesh -- found version 7.5.0
+[8.589s] -- Searching for dependencies of gz-physics7-mesh
+[8.590s] -- Looking for gz-common5 -- found version 5.7.1
+[8.591s] -- Searching for <gz-physics7> component [sdf]
+[8.599s] -- Looking for gz-physics7-sdf -- found version 7.5.0
+[8.599s] -- Searching for dependencies of gz-physics7-sdf
+[8.600s] -- Looking for sdformat14 -- found version 14.8.0
+[8.614s] -- Looking for gz-sensors8 -- found version 8.2.2
+[8.614s] -- Searching for dependencies of gz-sensors8
+[8.685s] -- Looking for gz-math7 -- found version 7.5.2
+[8.686s] -- Looking for gz-common5 -- found version 5.7.1
+[8.688s] -- Looking for gz-transport13 -- found version 13.4.1
+[8.689s] -- Looking for gz-rendering8 -- found version 8.2.2
+[8.690s] -- Looking for gz-msgs10 -- found version 10.3.2
+[8.692s] -- Looking for sdformat14 -- found version 14.8.0
+[8.694s] -- Searching for <gz-sensors8> component [air_pressure]
+[8.704s] -- Looking for gz-sensors8-air_pressure -- found version 8.2.2
+[8.706s] -- Searching for dependencies of gz-sensors8-air_pressure
+[8.707s] -- Searching for <gz-sensors8> component [air_speed]
+[8.716s] -- Looking for gz-sensors8-air_speed -- found version 8.2.2
+[8.717s] -- Searching for dependencies of gz-sensors8-air_speed
+[8.718s] -- Searching for <gz-sensors8> component [altimeter]
+[8.727s] -- Looking for gz-sensors8-altimeter -- found version 8.2.2
+[8.728s] -- Searching for dependencies of gz-sensors8-altimeter
+[8.729s] -- Searching for <gz-sensors8> component [imu]
+[8.738s] -- Looking for gz-sensors8-imu -- found version 8.2.2
+[8.739s] -- Searching for dependencies of gz-sensors8-imu
+[8.740s] -- Searching for <gz-sensors8> component [force_torque]
+[8.750s] -- Looking for gz-sensors8-force_torque -- found version 8.2.2
+[8.752s] -- Searching for dependencies of gz-sensors8-force_torque
+[8.754s] -- Searching for <gz-sensors8> component [logical_camera]
+[8.762s] -- Looking for gz-sensors8-logical_camera -- found version 8.2.2
+[8.762s] -- Searching for dependencies of gz-sensors8-logical_camera
+[8.764s] -- Searching for <gz-sensors8> component [magnetometer]
+[8.773s] -- Looking for gz-sensors8-magnetometer -- found version 8.2.2
+[8.774s] -- Searching for dependencies of gz-sensors8-magnetometer
+[8.775s] -- Searching for <gz-sensors8> component [navsat]
+[8.783s] -- Looking for gz-sensors8-navsat -- found version 8.2.2
+[8.783s] -- Searching for dependencies of gz-sensors8-navsat
+[8.785s] -- Searching for <gz-sensors8> component [dvl]
+[8.794s] -- Looking for gz-sensors8-dvl -- found version 8.2.2
+[8.794s] -- Searching for dependencies of gz-sensors8-dvl
+[8.795s] -- Looking for gz-sensors8 -- found version 8.2.2
+[8.796s] -- Searching for dependencies of gz-sensors8
+[8.864s] -- Looking for gz-math7 -- found version 7.5.2
+[8.864s] -- Looking for gz-common5 -- found version 5.7.1
+[8.865s] -- Looking for gz-transport13 -- found version 13.4.1
+[8.866s] -- Looking for gz-rendering8 -- found version 8.2.2
+[8.867s] -- Looking for gz-msgs10 -- found version 10.3.2
+[8.868s] -- Looking for sdformat14 -- found version 14.8.0
+[8.868s] -- Searching for <gz-sensors8> component [rendering]
+[8.878s] -- Looking for gz-sensors8-rendering -- found version 8.2.2
+[8.879s] -- Searching for dependencies of gz-sensors8-rendering
+[8.882s] -- Searching for <gz-sensors8> component [rendering]
+[8.882s] -- Searching for <gz-sensors8> component [lidar]
+[8.891s] -- Looking for gz-sensors8-lidar -- found version 8.2.2
+[8.891s] -- Searching for dependencies of gz-sensors8-lidar
+[8.892s] -- Looking for gz-sensors8 -- found version 8.2.2
+[8.893s] -- Searching for <gz-sensors8> component [gpu_lidar]
+[8.902s] -- Looking for gz-sensors8-gpu_lidar -- found version 8.2.2
+[8.902s] -- Searching for dependencies of gz-sensors8-gpu_lidar
+[8.903s] -- Looking for gz-sensors8 -- found version 8.2.2
+[8.905s] -- Searching for <gz-sensors8> component [camera]
+[8.914s] -- Looking for gz-sensors8-camera -- found version 8.2.2
+[8.915s] -- Searching for dependencies of gz-sensors8-camera
+[8.916s] -- Looking for gz-sensors8 -- found version 8.2.2
+[8.917s] -- Searching for <gz-sensors8> component [boundingbox_camera]
+[8.926s] -- Looking for gz-sensors8-boundingbox_camera -- found version 8.2.2
+[8.927s] -- Searching for dependencies of gz-sensors8-boundingbox_camera
+[8.928s] -- Searching for <gz-sensors8> component [segmentation_camera]
+[8.938s] -- Looking for gz-sensors8-segmentation_camera -- found version 8.2.2
+[8.939s] -- Searching for dependencies of gz-sensors8-segmentation_camera
+[8.940s] -- Searching for <gz-sensors8> component [depth_camera]
+[8.950s] -- Looking for gz-sensors8-depth_camera -- found version 8.2.2
+[8.950s] -- Searching for dependencies of gz-sensors8-depth_camera
+[8.951s] -- Looking for gz-sensors8 -- found version 8.2.2
+[8.952s] -- Searching for <gz-sensors8> component [rgbd_camera]
+[8.963s] -- Looking for gz-sensors8-rgbd_camera -- found version 8.2.2
+[8.963s] -- Searching for dependencies of gz-sensors8-rgbd_camera
+[8.964s] -- Looking for gz-sensors8 -- found version 8.2.2
+[8.966s] -- Searching for <gz-sensors8> component [thermal_camera]
+[8.976s] -- Looking for gz-sensors8-thermal_camera -- found version 8.2.2
+[8.976s] -- Searching for dependencies of gz-sensors8-thermal_camera
+[8.977s] -- Looking for gz-sensors8 -- found version 8.2.2
+[8.979s] -- Searching for <gz-sensors8> component [wide_angle_camera]
+[8.989s] -- Looking for gz-sensors8-wide_angle_camera -- found version 8.2.2
+[8.990s] -- Searching for dependencies of gz-sensors8-wide_angle_camera
+[8.993s] -- Looking for gz-rendering8 -- found version 8.2.2
+[8.994s] -- Looking for gz-math7 -- found version 7.5.2
+[8.995s] -- Looking for gz-utils2 -- found version 2.2.1
+[9.067s] -- Looking for gz-plugin2 -- found version 2.0.4
+[9.257s] -- Configuring done (9.2s)
+[9.371s] -- Generating done (0.1s)
+[9.394s] -- Build files have been written to: /ros2_ws/build/turtlebot3_gazebo
+[9.431s] Invoked command in '/ros2_ws/build/turtlebot3_gazebo' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/ros2_ws/install/webots_ros2:/ros2_ws/install/webots_ros2_universal_robot:/ros2_ws/install/webots_ros2_turtlebot:/ros2_ws/install/webots_ros2_tiago:/ros2_ws/install/webots_ros2_tests:/ros2_ws/install/webots_ros2_tesla:/ros2_ws/install/webots_ros2_mavic:/ros2_ws/install/webots_ros2_husarion:/ros2_ws/install/webots_ros2_epuck:/ros2_ws/install/webots_ros2_crazyflie:/ros2_ws/install/webots_ros2_importer:/ros2_ws/install/turtlebot3_teleop:/ros2_ws/install/turtlebot3_example:/ros2_ws/install/py_srvcli:/ros2_ws/install/my_package:/ros2_ws/install/launch_testing_examples:/ros2_ws/install/examples_rclpy_pointcloud_publisher:/ros2_ws/install/examples_rclpy_minimal_subscriber:/ros2_ws/install/examples_rclpy_minimal_service:/ros2_ws/install/examples_rclpy_minimal_publisher:/ros2_ws/install/examples_rclpy_minimal_client:/ros2_ws/install/examples_rclpy_minimal_action_server:/ros2_ws/install/examples_rclpy_minimal_action_client:/ros2_ws/install/examples_rclpy_guard_conditions:/ros2_ws/install/examples_rclpy_executors:/ros2_ws/install/BurgerRobot_Simulation:/opt/ros/jazzy /usr/bin/cmake /ros2_ws/src/turtlebot3_simulations/turtlebot3_gazebo -DCMAKE_INSTALL_PREFIX=/ros2_ws/install/turtlebot3_gazebo
+[9.434s] Invoking command in '/ros2_ws/build/turtlebot3_gazebo': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/ros2_ws/install/webots_ros2:/ros2_ws/install/webots_ros2_universal_robot:/ros2_ws/install/webots_ros2_turtlebot:/ros2_ws/install/webots_ros2_tiago:/ros2_ws/install/webots_ros2_tests:/ros2_ws/install/webots_ros2_tesla:/ros2_ws/install/webots_ros2_mavic:/ros2_ws/install/webots_ros2_husarion:/ros2_ws/install/webots_ros2_epuck:/ros2_ws/install/webots_ros2_crazyflie:/ros2_ws/install/webots_ros2_importer:/ros2_ws/install/turtlebot3_teleop:/ros2_ws/install/turtlebot3_example:/ros2_ws/install/py_srvcli:/ros2_ws/install/my_package:/ros2_ws/install/launch_testing_examples:/ros2_ws/install/examples_rclpy_pointcloud_publisher:/ros2_ws/install/examples_rclpy_minimal_subscriber:/ros2_ws/install/examples_rclpy_minimal_service:/ros2_ws/install/examples_rclpy_minimal_publisher:/ros2_ws/install/examples_rclpy_minimal_client:/ros2_ws/install/examples_rclpy_minimal_action_server:/ros2_ws/install/examples_rclpy_minimal_action_client:/ros2_ws/install/examples_rclpy_guard_conditions:/ros2_ws/install/examples_rclpy_executors:/ros2_ws/install/BurgerRobot_Simulation:/opt/ros/jazzy /usr/bin/cmake --build /ros2_ws/build/turtlebot3_gazebo -- -j16 -l16
+[9.593s] [ 12%] [32mBuilding CXX object CMakeFiles/turtlebot3_drive.dir/src/turtlebot3_drive.cpp.o[0m
+[9.597s] [ 37%] [32mBuilding CXX object CMakeFiles/obstacles.dir/src/obstacles.cpp.o[0m
+[9.597s] [ 37%] [32mBuilding CXX object CMakeFiles/obstacle1.dir/src/obstacle1.cpp.o[0m
+[9.600s] [ 50%] [32mBuilding CXX object CMakeFiles/obstacle2.dir/src/obstacle2.cpp.o[0m
+[15.355s] [ 62%] [32m[1mLinking CXX shared library libobstacle2.so[0m
+[15.395s] [ 75%] [32m[1mLinking CXX shared library libobstacle1.so[0m
+[16.249s] [ 75%] Built target obstacle2
+[16.440s] [ 75%] Built target obstacle1
+[17.335s] [ 87%] [32m[1mLinking CXX shared library libobstacles.so[0m
+[18.226s] [ 87%] Built target obstacles
+[30.282s] [100%] [32m[1mLinking CXX executable turtlebot3_drive[0m
+[31.096s] [100%] Built target turtlebot3_drive
+[31.126s] Invoked command in '/ros2_ws/build/turtlebot3_gazebo' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/ros2_ws/install/webots_ros2:/ros2_ws/install/webots_ros2_universal_robot:/ros2_ws/install/webots_ros2_turtlebot:/ros2_ws/install/webots_ros2_tiago:/ros2_ws/install/webots_ros2_tests:/ros2_ws/install/webots_ros2_tesla:/ros2_ws/install/webots_ros2_mavic:/ros2_ws/install/webots_ros2_husarion:/ros2_ws/install/webots_ros2_epuck:/ros2_ws/install/webots_ros2_crazyflie:/ros2_ws/install/webots_ros2_importer:/ros2_ws/install/turtlebot3_teleop:/ros2_ws/install/turtlebot3_example:/ros2_ws/install/py_srvcli:/ros2_ws/install/my_package:/ros2_ws/install/launch_testing_examples:/ros2_ws/install/examples_rclpy_pointcloud_publisher:/ros2_ws/install/examples_rclpy_minimal_subscriber:/ros2_ws/install/examples_rclpy_minimal_service:/ros2_ws/install/examples_rclpy_minimal_publisher:/ros2_ws/install/examples_rclpy_minimal_client:/ros2_ws/install/examples_rclpy_minimal_action_server:/ros2_ws/install/examples_rclpy_minimal_action_client:/ros2_ws/install/examples_rclpy_guard_conditions:/ros2_ws/install/examples_rclpy_executors:/ros2_ws/install/BurgerRobot_Simulation:/opt/ros/jazzy /usr/bin/cmake --build /ros2_ws/build/turtlebot3_gazebo -- -j16 -l16
+[31.128s] Invoking command in '/ros2_ws/build/turtlebot3_gazebo': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/ros2_ws/install/webots_ros2:/ros2_ws/install/webots_ros2_universal_robot:/ros2_ws/install/webots_ros2_turtlebot:/ros2_ws/install/webots_ros2_tiago:/ros2_ws/install/webots_ros2_tests:/ros2_ws/install/webots_ros2_tesla:/ros2_ws/install/webots_ros2_mavic:/ros2_ws/install/webots_ros2_husarion:/ros2_ws/install/webots_ros2_epuck:/ros2_ws/install/webots_ros2_crazyflie:/ros2_ws/install/webots_ros2_importer:/ros2_ws/install/turtlebot3_teleop:/ros2_ws/install/turtlebot3_example:/ros2_ws/install/py_srvcli:/ros2_ws/install/my_package:/ros2_ws/install/launch_testing_examples:/ros2_ws/install/examples_rclpy_pointcloud_publisher:/ros2_ws/install/examples_rclpy_minimal_subscriber:/ros2_ws/install/examples_rclpy_minimal_service:/ros2_ws/install/examples_rclpy_minimal_publisher:/ros2_ws/install/examples_rclpy_minimal_client:/ros2_ws/install/examples_rclpy_minimal_action_server:/ros2_ws/install/examples_rclpy_minimal_action_client:/ros2_ws/install/examples_rclpy_guard_conditions:/ros2_ws/install/examples_rclpy_executors:/ros2_ws/install/BurgerRobot_Simulation:/opt/ros/jazzy /usr/bin/cmake --install /ros2_ws/build/turtlebot3_gazebo
+[31.149s] -- Install configuration: ""
+[31.152s] -- Installing: /ros2_ws/install/turtlebot3_gazebo/lib/turtlebot3_gazebo/turtlebot3_drive
+[31.176s] -- Set non-toolchain portion of runtime path of "/ros2_ws/install/turtlebot3_gazebo/lib/turtlebot3_gazebo/turtlebot3_drive" to ""
+[31.176s] -- Installing: /ros2_ws/install/turtlebot3_gazebo/lib/turtlebot3_gazebo/libobstacles.so
+[31.180s] -- Set non-toolchain portion of runtime path of "/ros2_ws/install/turtlebot3_gazebo/lib/turtlebot3_gazebo/libobstacles.so" to ""
+[31.181s] -- Installing: /ros2_ws/install/turtlebot3_gazebo/lib/turtlebot3_gazebo/libobstacle1.so
+[31.184s] -- Set non-toolchain portion of runtime path of "/ros2_ws/install/turtlebot3_gazebo/lib/turtlebot3_gazebo/libobstacle1.so" to ""
+[31.184s] -- Installing: /ros2_ws/install/turtlebot3_gazebo/lib/turtlebot3_gazebo/libobstacle2.so
+[31.187s] -- Set non-toolchain portion of runtime path of "/ros2_ws/install/turtlebot3_gazebo/lib/turtlebot3_gazebo/libobstacle2.so" to ""
+[31.187s] -- Installing: /ros2_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//launch
+[31.189s] -- Installing: /ros2_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//launch/spawn_turtlebot3.launch.py
+[31.189s] -- Installing: /ros2_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//launch/turtlebot3_dqn_stage1.launch.py
+[31.190s] -- Installing: /ros2_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//launch/turtlebot3_house.launch.py
+[31.190s] -- Installing: /ros2_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//launch/robot_state_publisher.launch.py
+[31.191s] -- Installing: /ros2_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//launch/empty_world.launch.py
+[31.191s] -- Installing: /ros2_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//launch/turtlebot3_dqn_stage4.launch.py
+[31.192s] -- Installing: /ros2_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//launch/my_world.launch.py
+[31.192s] -- Installing: /ros2_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//launch/turtlebot3_dqn_stage3.launch.py
+[31.193s] -- Installing: /ros2_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//launch/turtlebot3_dqn_stage2.launch.py
+[31.193s] -- Installing: /ros2_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//launch/turtlebot3_world.launch.py
+[31.194s] -- Installing: /ros2_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models
+[31.195s] -- Installing: /ros2_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_common
+[31.196s] -- Installing: /ros2_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_common/meshes
+[31.196s] -- Installing: /ros2_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_common/meshes/lds.dae
+[31.197s] -- Installing: /ros2_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_common/meshes/waffle_pi_base.dae
+[31.198s] -- Installing: /ros2_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_common/meshes/waffle_base.dae
+[31.198s] -- Installing: /ros2_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_common/meshes/tire.dae
+[31.199s] -- Installing: /ros2_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_common/meshes/r200.dae
+[31.201s] -- Installing: /ros2_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_common/meshes/bases
+[31.201s] -- Installing: /ros2_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_common/meshes/bases/burger_base.stl
+[31.225s] -- Installing: /ros2_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_common/meshes/bases/waffle_pi_base.stl
+[31.257s] -- Installing: /ros2_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_common/meshes/bases/waffle_base.stl
+[31.322s] -- Installing: /ros2_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_common/meshes/sensors
+[31.323s] -- Installing: /ros2_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_common/meshes/sensors/astra.jpg
+[31.324s] -- Installing: /ros2_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_common/meshes/sensors/astra.dae
+[31.363s] -- Installing: /ros2_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_common/meshes/sensors/r200.dae
+[31.364s] -- Installing: /ros2_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_common/meshes/sensors/lds.stl
+[31.367s] -- Installing: /ros2_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_common/meshes/sensors/r200.jpg
+[31.368s] -- Installing: /ros2_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_common/meshes/wheels
+[31.369s] -- Installing: /ros2_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_common/meshes/wheels/right_tire.stl
+[31.375s] -- Installing: /ros2_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_common/meshes/wheels/left_tire.stl
+[31.380s] -- Installing: /ros2_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_common/meshes/burger_base.dae
+[31.381s] -- Installing: /ros2_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_common/model.config
+[31.381s] -- Installing: /ros2_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_world
+[31.383s] -- Installing: /ros2_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_world/model-1_4.sdf
+[31.383s] -- Installing: /ros2_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_world/model.sdf
+[31.384s] -- Installing: /ros2_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_world/meshes
+[31.385s] -- Installing: /ros2_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_world/meshes/wall.dae
+[31.385s] -- Installing: /ros2_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_world/meshes/hexagon.dae
+[31.386s] -- Installing: /ros2_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_world/model.config
+[31.386s] -- Installing: /ros2_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_waffle_pi
+[31.387s] -- Installing: /ros2_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_waffle_pi/model-1_4_.sdf
+[31.388s] -- Installing: /ros2_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_waffle_pi/model.sdf
+[31.388s] -- Installing: /ros2_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_waffle_pi/model.config
+[31.389s] -- Installing: /ros2_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_burger
+[31.390s] -- Installing: /ros2_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_burger/model-1_4.sdf
+[31.390s] -- Installing: /ros2_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_burger/model.sdf
+[31.391s] -- Installing: /ros2_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_burger/model.config
+[31.391s] -- Installing: /ros2_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_burger_cam
+[31.392s] -- Installing: /ros2_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_burger_cam/model-1_4.sdf
+[31.393s] -- Installing: /ros2_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_burger_cam/model.sdf
+[31.393s] -- Installing: /ros2_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_burger_cam/model.config
+[31.394s] -- Installing: /ros2_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_dqn_world
+[31.395s] -- Installing: /ros2_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_dqn_world/obstacle1
+[31.395s] -- Installing: /ros2_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_dqn_world/obstacle1/model.sdf
+[31.396s] -- Installing: /ros2_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_dqn_world/obstacle1/model.config
+[31.396s] -- Installing: /ros2_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_dqn_world/obstacles
+[31.397s] -- Installing: /ros2_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_dqn_world/obstacles/model.sdf
+[31.397s] -- Installing: /ros2_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_dqn_world/obstacles/model.config
+[31.398s] -- Installing: /ros2_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_dqn_world/obstacle2
+[31.399s] -- Installing: /ros2_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_dqn_world/obstacle2/model.sdf
+[31.399s] -- Installing: /ros2_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_dqn_world/obstacle2/model.config
+[31.399s] -- Installing: /ros2_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_dqn_world/goal_box
+[31.400s] -- Installing: /ros2_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_dqn_world/goal_box/model.sdf
+[31.401s] -- Installing: /ros2_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_dqn_world/goal_box/model.config
+[31.401s] -- Installing: /ros2_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_dqn_world/model.sdf
+[31.401s] -- Installing: /ros2_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_dqn_world/textures
+[31.402s] -- Installing: /ros2_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_dqn_world/textures/wood.png
+[31.403s] -- Installing: /ros2_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_dqn_world/inner_walls
+[31.404s] -- Installing: /ros2_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_dqn_world/inner_walls/model.sdf
+[31.404s] -- Installing: /ros2_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_dqn_world/inner_walls/textures
+[31.405s] -- Installing: /ros2_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_dqn_world/inner_walls/textures/wood.png
+[31.406s] -- Installing: /ros2_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_dqn_world/inner_walls/model.config
+[31.407s] -- Installing: /ros2_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_dqn_world/model.config
+[31.407s] -- Installing: /ros2_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_waffle
+[31.408s] -- Installing: /ros2_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_waffle/model-1_4.sdf
+[31.409s] -- Installing: /ros2_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_waffle/model.sdf
+[31.409s] -- Installing: /ros2_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_waffle/model.config
+[31.410s] -- Installing: /ros2_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_house
+[31.410s] -- Installing: /ros2_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_house/first_2015_trash_can
+[31.411s] -- Installing: /ros2_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_house/first_2015_trash_can/model.sdf
+[31.411s] -- Installing: /ros2_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_house/first_2015_trash_can/meshes
+[31.412s] -- Installing: /ros2_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_house/first_2015_trash_can/meshes/trash_can.dae
+[31.415s] -- Installing: /ros2_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_house/first_2015_trash_can/model.config
+[31.416s] -- Installing: /ros2_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_house/table_marble
+[31.416s] -- Installing: /ros2_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_house/table_marble/model-1_4.sdf
+[31.417s] -- Installing: /ros2_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_house/table_marble/model.sdf
+[31.417s] -- Installing: /ros2_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_house/table_marble/materials
+[31.418s] -- Installing: /ros2_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_house/table_marble/materials/scripts
+[31.419s] -- Installing: /ros2_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_house/table_marble/materials/scripts/table_lightmap.material
+[31.419s] -- Installing: /ros2_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_house/table_marble/materials/textures
+[31.420s] -- Installing: /ros2_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_house/table_marble/materials/textures/marble.png
+[31.421s] -- Installing: /ros2_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_house/table_marble/materials/textures/table_lightmap.png
+[31.422s] -- Installing: /ros2_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_house/table_marble/meshes
+[31.423s] -- Installing: /ros2_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_house/table_marble/meshes/table_lightmap.dae
+[31.425s] -- Installing: /ros2_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_house/table_marble/model.config
+[31.426s] -- Installing: /ros2_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_house/mailbox
+[31.427s] -- Installing: /ros2_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_house/mailbox/model-1_3.sdf
+[31.428s] -- Installing: /ros2_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_house/mailbox/model-1_4.sdf
+[31.428s] -- Installing: /ros2_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_house/mailbox/model.sdf
+[31.429s] -- Installing: /ros2_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_house/mailbox/materials
+[31.429s] -- Installing: /ros2_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_house/mailbox/materials/scripts
+[31.430s] -- Installing: /ros2_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_house/mailbox/materials/scripts/mailbox.material
+[31.431s] -- Installing: /ros2_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_house/mailbox/materials/textures
+[31.432s] -- Installing: /ros2_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_house/mailbox/materials/textures/Mailbox_Diffuse.png
+[31.434s] -- Installing: /ros2_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_house/mailbox/materials/textures/Mailbox_Diffuse.tga.orig
+[31.438s] -- Installing: /ros2_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_house/mailbox/materials/textures/Mailbox_Spec.png
+[31.440s] -- Installing: /ros2_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_house/mailbox/meshes
+[31.441s] -- Installing: /ros2_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_house/mailbox/meshes/mailbox.dae
+[31.441s] -- Installing: /ros2_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_house/mailbox/model.config
+[31.442s] -- Installing: /ros2_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_house/model.sdf
+[31.443s] -- Installing: /ros2_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_house/textures
+[31.444s] -- Installing: /ros2_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_house/textures/bricks.png
+[31.454s] -- Installing: /ros2_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_house/textures/wood.png
+[31.455s] -- Installing: /ros2_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_house/cafe_table
+[31.456s] -- Installing: /ros2_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_house/cafe_table/model-1_4.sdf
+[31.457s] -- Installing: /ros2_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_house/cafe_table/model.sdf
+[31.457s] -- Installing: /ros2_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_house/cafe_table/materials
+[31.458s] -- Installing: /ros2_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_house/cafe_table/materials/textures
+[31.459s] -- Installing: /ros2_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_house/cafe_table/materials/textures/Wood_Floor_Dark.jpg
+[31.459s] -- Installing: /ros2_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_house/cafe_table/materials/textures/Maple.jpg
+[31.460s] -- Installing: /ros2_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_house/cafe_table/meshes
+[31.461s] -- Installing: /ros2_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_house/cafe_table/meshes/cafe_table.dae
+[31.462s] -- Installing: /ros2_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_house/cafe_table/model.config
+[31.462s] -- Installing: /ros2_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_house/model.config
+[31.463s] -- Installing: /ros2_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//params
+[31.464s] -- Installing: /ros2_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//params/turtlebot3_burger_bridge.yaml
+[31.464s] -- Installing: /ros2_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//params/turtlebot3_waffle_pi_bridge.yaml
+[31.465s] -- Installing: /ros2_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//params/turtlebot3_burger_cam_bridge.yaml
+[31.465s] -- Installing: /ros2_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//params/turtlebot3_waffle_bridge.yaml
+[31.466s] -- Installing: /ros2_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//rviz
+[31.467s] -- Installing: /ros2_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//rviz/tb3_gazebo.rviz
+[31.467s] -- Installing: /ros2_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//urdf
+[31.468s] -- Installing: /ros2_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//urdf/turtlebot3_burger.urdf
+[31.468s] -- Installing: /ros2_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//urdf/common_properties.urdf
+[31.469s] -- Installing: /ros2_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//urdf/turtlebot3_burger_cam.urdf
+[31.469s] -- Installing: /ros2_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//urdf/turtlebot3_waffle_pi.urdf
+[31.470s] -- Installing: /ros2_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//urdf/turtlebot3_waffle.urdf
+[31.471s] -- Installing: /ros2_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//worlds
+[31.471s] -- Installing: /ros2_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//worlds/turtlebot3_dqn_stage3.world
+[31.472s] -- Installing: /ros2_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//worlds/turtlebot3_house.world
+[31.472s] -- Installing: /ros2_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//worlds/my_world.world
+[31.473s] -- Installing: /ros2_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//worlds/turtlebot3_dqn_stage4.world
+[31.473s] -- Installing: /ros2_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//worlds/turtlebot3_dqn_stage1.world
+[31.474s] -- Installing: /ros2_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//worlds/empty_world.world
+[31.475s] -- Installing: /ros2_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//worlds/turtlebot3_dqn_stage2.world
+[31.475s] -- Installing: /ros2_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//worlds/turtlebot3_world.world
+[31.476s] -- Installing: /ros2_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//worlds/turtlebot3_autorace_2020.world
+[31.476s] -- Installing: /ros2_ws/install/turtlebot3_gazebo/include/
+[31.477s] -- Installing: /ros2_ws/install/turtlebot3_gazebo/include//turtlebot3_gazebo
+[31.478s] -- Installing: /ros2_ws/install/turtlebot3_gazebo/include//turtlebot3_gazebo/obstacles.hpp
+[31.479s] -- Installing: /ros2_ws/install/turtlebot3_gazebo/include//turtlebot3_gazebo/obstacle2.hpp
+[31.479s] -- Installing: /ros2_ws/install/turtlebot3_gazebo/include//turtlebot3_gazebo/turtlebot3_drive.hpp
+[31.480s] -- Installing: /ros2_ws/install/turtlebot3_gazebo/include//turtlebot3_gazebo/traffic_light_plugin.hpp
+[31.480s] -- Installing: /ros2_ws/install/turtlebot3_gazebo/include//turtlebot3_gazebo/obstacle1.hpp
+[31.481s] -- Installing: /ros2_ws/install/turtlebot3_gazebo/include//turtlebot3_gazebo/traffic_bar_plugin.hpp
+[31.483s] -- Installing: /ros2_ws/install/turtlebot3_gazebo/share/ament_index/resource_index/package_run_dependencies/turtlebot3_gazebo
+[31.485s] -- Installing: /ros2_ws/install/turtlebot3_gazebo/share/ament_index/resource_index/parent_prefix_path/turtlebot3_gazebo
+[31.486s] -- Installing: /ros2_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo/environment/ament_prefix_path.sh
+[31.487s] -- Installing: /ros2_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo/environment/ament_prefix_path.dsv
+[31.487s] -- Installing: /ros2_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo/environment/path.sh
+[31.488s] -- Installing: /ros2_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo/environment/path.dsv
+[31.488s] -- Installing: /ros2_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo/local_setup.bash
+[31.489s] -- Installing: /ros2_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo/local_setup.sh
+[31.489s] -- Installing: /ros2_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo/local_setup.zsh
+[31.490s] -- Installing: /ros2_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo/local_setup.dsv
+[31.490s] -- Installing: /ros2_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo/package.dsv
+[31.491s] -- Installing: /ros2_ws/install/turtlebot3_gazebo/share/ament_index/resource_index/packages/turtlebot3_gazebo
+[31.492s] -- Installing: /ros2_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo/cmake/ament_cmake_export_include_directories-extras.cmake
+[31.493s] -- Installing: /ros2_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo/cmake/ament_cmake_export_dependencies-extras.cmake
+[31.493s] -- Installing: /ros2_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo/cmake/turtlebot3_gazeboConfig.cmake
+[31.493s] -- Installing: /ros2_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo/cmake/turtlebot3_gazeboConfig-version.cmake
+[31.494s] -- Installing: /ros2_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo/package.xml
+[31.499s] Invoked command in '/ros2_ws/build/turtlebot3_gazebo' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/ros2_ws/install/webots_ros2:/ros2_ws/install/webots_ros2_universal_robot:/ros2_ws/install/webots_ros2_turtlebot:/ros2_ws/install/webots_ros2_tiago:/ros2_ws/install/webots_ros2_tests:/ros2_ws/install/webots_ros2_tesla:/ros2_ws/install/webots_ros2_mavic:/ros2_ws/install/webots_ros2_husarion:/ros2_ws/install/webots_ros2_epuck:/ros2_ws/install/webots_ros2_crazyflie:/ros2_ws/install/webots_ros2_importer:/ros2_ws/install/turtlebot3_teleop:/ros2_ws/install/turtlebot3_example:/ros2_ws/install/py_srvcli:/ros2_ws/install/my_package:/ros2_ws/install/launch_testing_examples:/ros2_ws/install/examples_rclpy_pointcloud_publisher:/ros2_ws/install/examples_rclpy_minimal_subscriber:/ros2_ws/install/examples_rclpy_minimal_service:/ros2_ws/install/examples_rclpy_minimal_publisher:/ros2_ws/install/examples_rclpy_minimal_client:/ros2_ws/install/examples_rclpy_minimal_action_server:/ros2_ws/install/examples_rclpy_minimal_action_client:/ros2_ws/install/examples_rclpy_guard_conditions:/ros2_ws/install/examples_rclpy_executors:/ros2_ws/install/BurgerRobot_Simulation:/opt/ros/jazzy /usr/bin/cmake --install /ros2_ws/build/turtlebot3_gazebo

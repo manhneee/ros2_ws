@@ -1,0 +1,9 @@
+/ros2_ws/build/my_mapping_world/CMakeFiles/uninstall.dir
+/ros2_ws/build/my_mapping_world/CMakeFiles/my_mapping_world_uninstall.dir
+/ros2_ws/build/my_mapping_world/CMakeFiles/test.dir
+/ros2_ws/build/my_mapping_world/CMakeFiles/edit_cache.dir
+/ros2_ws/build/my_mapping_world/CMakeFiles/rebuild_cache.dir
+/ros2_ws/build/my_mapping_world/CMakeFiles/list_install_components.dir
+/ros2_ws/build/my_mapping_world/CMakeFiles/install.dir
+/ros2_ws/build/my_mapping_world/CMakeFiles/install/local.dir
+/ros2_ws/build/my_mapping_world/CMakeFiles/install/strip.dir

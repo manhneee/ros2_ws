@@ -1,0 +1,16 @@
+/ros2_ws/install/my_mapping_world/share/my_mapping_world/launch/mapping_with_robot.launch.py
+/ros2_ws/install/my_mapping_world/share/ament_index/resource_index/package_run_dependencies/my_mapping_world
+/ros2_ws/install/my_mapping_world/share/ament_index/resource_index/parent_prefix_path/my_mapping_world
+/ros2_ws/install/my_mapping_world/share/my_mapping_world/environment/ament_prefix_path.sh
+/ros2_ws/install/my_mapping_world/share/my_mapping_world/environment/ament_prefix_path.dsv
+/ros2_ws/install/my_mapping_world/share/my_mapping_world/environment/path.sh
+/ros2_ws/install/my_mapping_world/share/my_mapping_world/environment/path.dsv
+/ros2_ws/install/my_mapping_world/share/my_mapping_world/local_setup.bash
+/ros2_ws/install/my_mapping_world/share/my_mapping_world/local_setup.sh
+/ros2_ws/install/my_mapping_world/share/my_mapping_world/local_setup.zsh
+/ros2_ws/install/my_mapping_world/share/my_mapping_world/local_setup.dsv
+/ros2_ws/install/my_mapping_world/share/my_mapping_world/package.dsv
+/ros2_ws/install/my_mapping_world/share/ament_index/resource_index/packages/my_mapping_world
+/ros2_ws/install/my_mapping_world/share/my_mapping_world/cmake/my_mapping_worldConfig.cmake
+/ros2_ws/install/my_mapping_world/share/my_mapping_world/cmake/my_mapping_worldConfig-version.cmake
+/ros2_ws/install/my_mapping_world/share/my_mapping_world/package.xml
